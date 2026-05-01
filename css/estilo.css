@@ -1,0 +1,263 @@
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+/* TÍTULO */
+.titol {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+/* IMÁGENES */
+img {
+    width: 250px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* INFO DEBAJO (nombre + precio) */
+.info-manga {
+    margin-top: 10px;
+    text-align: left;
+    flex: 1;
+}
+
+/* NOMBRE */
+.nombre {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* PRECIO EN ROJO */
+.precio {
+    color: red;
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+/* CAJAS (para que se vean las columnas) */
+.caixa {
+    border: 2px solid black;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 20px;   
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* COLORES DE CADA MANGA */
+.vermell {
+    border-color: red;
+}
+
+.verd {
+    border-color: green;
+}
+
+.blau {
+    border-color: blue;
+}
+
+.lila {
+    border-color: purple;
+}
+
+.taronja {
+    border-color: orange;
+}
+
+.marino {
+    border-color: navy;
+}
+
+/* EFECTO HOVER (queda más pro) */
+.caixa:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+.compra {
+margin-top: 15px;
+padding: 10px 20px;
+background-color: black;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+transition: 0.3s;
+}
+.compra:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
+
+
+/* FORMULARIO DE COMPRA */
+.form-container {
+    width: 400px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.pagina-manga {
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: center;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.titulo-manga {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.imagen-manga {
+    width: 250px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.descripcion {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.precio-detalle {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.precio-detalle span {
+    color: red;
+    font-weight: bold;
+}
+
+.volver a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.volver a:hover {
+    color: red;
+}
+
+/* FORMULARIO GENERAL */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUTS Y SELECT */
+.formulario input,
+.formulario select {
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* EFECTO FOCUS */
+.formulario input:focus,
+.formulario select:focus {
+    border-color: black;
+    outline: none;
+}
+
+/* BOTÓN ENVIAR */
+.compra {
+    margin-top: 10px;
+    width: 100%;
+}
+/* ENLACE VOLVER */
+.volver-form {
+    text-align: center;
+    margin-top: 15px;
+}
+.volver-form a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.volver-form a:hover {
+    color: red;
+}
+
+@media (max-width: 768px) {
+
+    /* Reduce tamaño de imágenes */
+    .caixa img {
+        width: 200px;
+    }
+
+    /* Cajas más compactas */
+    .caixa {
+        padding: 12px;
+        margin: 12px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Texto centrado */
+    .info-manga {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    /* Título más pequeño */
+    .titol {
+        font-size: 24px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    /* Imágenes aún más pequeñas en móvil pequeño */
+    .caixa img {
+        width: 160px;
+    }
+
+    /* Cajas más pequeñas */
+    .caixa {
+        padding: 10px;
+        margin: 8px;
+    }
+
+    /* Nombre y precio más compactos */
+    .nombre {
+        font-size: 18px;
+    }
+
+    .precio {
+        font-size: 16px;
+    }
+
+    /* Footer más compacto */
+    .footer {
+        padding: 10px;
+        font-size: 14px;
+    }
+}

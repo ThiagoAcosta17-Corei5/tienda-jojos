@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Compra</title>
+    <link rel="stylesheet" href="./css/estilo.css">
+</head>
+<body>
+
+    <h1 class="titol">Formulario de Compra</h1>
+
+    <div class="form-container">
+
+        <form class="formulario">
+
+            <label>Nombre completo</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Dirección</label>
+            <input type="text" required>
+
+            <label>Método de pago</label>
+            <select required>
+                <option>Tarjeta de crédito</option>
+                <option>PayPal</option>
+                <option>Transferencia bancaria</option>
+            </select>
+
+            <button type="submit" class="compra enviar">Finalizar compra</button>
+
+            <p class="volver-form"><a href="index.html">← Volver a la tienda</a></p>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
